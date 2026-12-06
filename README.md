@@ -1,5 +1,5 @@
 # 💫 About Me:
-Hi there 👋! My name is Mohith and I am currently a Senior at The Univeristy of Wisconsin-Madison. I am majoring in Computer Science and Economics. My hobbies include distance running (I am training for a sub-3 hour marathon), reading, and journaling. Please feel free to email me!
+Hi there 👋! My name is Mohith, please feel free to email me!
 
 
 ## 🌐 Socials:
